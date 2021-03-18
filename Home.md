@@ -1,10 +1,10 @@
 # AI Dungeon Resources Wiki
 
 ### Table of Contents
-- [How AI Dungeon Works In Detail](https://github.com/l-io-n/AIDungeon-Resources/wiki/Home/_edit#how-ai-dungeon-works-in-detail)
-- [World Info](https://github.com/l-io-n/AIDungeon-Resources/wiki/Home/_edit#world-info)
-- [Scripting](https://github.com/l-io-n/AIDungeon-Resources/wiki/Home/_edit#scripting)
-- [Infrequently Asked Questions](https://github.com/l-io-n/AIDungeon-Resources/wiki/Home/_edit#infrequently-asked-questions)
+- [How AI Dungeon Works In Detail](https://github.com/l-io-n/AIDungeon-Resources/wiki/Home/#how-ai-dungeon-works-in-detail)
+- [World Info](https://github.com/l-io-n/AIDungeon-Resources/wiki/Home/#world-info)
+- [Scripting](https://github.com/l-io-n/AIDungeon-Resources/wiki/Home/#scripting)
+- [Infrequently Asked Questions](https://github.com/l-io-n/AIDungeon-Resources/wiki/Home/#infrequently-asked-questions)
 
 <br />
 
