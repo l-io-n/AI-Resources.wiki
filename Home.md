@@ -23,7 +23,11 @@ Importing/exporting WI into other scenarios
 <br />
 
 ## Scripting
+Popular Utility Scripts
+
 Javascript (link to JS basics tutorial site)
+Regex
+https://github.com/latitudegames/Scripting
 
 <br />
 
