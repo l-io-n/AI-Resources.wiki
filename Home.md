@@ -1,5 +1,7 @@
 # AI Dungeon Resources Wiki
 
+WIP
+
 ### Table of Contents
 - [How AI Dungeon Works In Detail](https://github.com/l-io-n/AIDungeon-Resources/wiki/Home/#how-ai-dungeon-works-in-detail)
 - [World Info](https://github.com/l-io-n/AIDungeon-Resources/wiki/Home/#world-info)
@@ -16,6 +18,7 @@
 
 ## World Info
 **test** <br />
+Importing/exporting WI into other scenarios
 
 <br />
 
